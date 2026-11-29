@@ -43,7 +43,7 @@ public class PaybackMod implements ClientModInitializer {
 
                 Component button = Component.literal(" [Pay back " + payback + "]")
                     .setStyle(style);
-                Minecraft.getInstance().gui.getChat().addMessage(button);
+                Minecraft.getInstance().player.displayClientMessage(button, false);
             } catch (NumberFormatException ignored) {
                 // Ignore payment messages that do not contain a parseable amount.
             }
